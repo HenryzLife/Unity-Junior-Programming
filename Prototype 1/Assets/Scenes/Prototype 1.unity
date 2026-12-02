@@ -938,6 +938,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ba686a53cba0b14697a726eca7d7367, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  speed: 10
 --- !u!54 &879875567
 Rigidbody:
   m_ObjectHideFlags: 0
