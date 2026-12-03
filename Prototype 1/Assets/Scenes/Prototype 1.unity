@@ -952,8 +952,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ba686a53cba0b14697a726eca7d7367, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  speed: 15
-  turnSpeed: 0
+  speed: 25
+  turnSpeed: 70
   moveAction:
     m_Name: Move
     m_Type: 0
@@ -1044,7 +1044,6 @@ MonoBehaviour:
       m_Flags: 8
     m_Flags: 0
     m_Priority: 0
-  moveInput: {x: 0, y: 0}
 --- !u!4 &879875566 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 436868, guid: 70bf34f6c25c948458f254e87188b00b, type: 3}
