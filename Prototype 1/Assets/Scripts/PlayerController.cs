@@ -30,7 +30,7 @@ public class PlayerController : MonoBehaviour
         // Move the vehicle forward/back along Local Z using the y component
         transform.Translate(Vector3.forward * Time.deltaTime * speed * moveInput.y);
         
-        // Rotate around local Y (yaw) using the x component
+        // Rotate around local Y (yaw) using the x componentS
         transform.Rotate(Vector3.up, Time.deltaTime * turnSpeed * moveInput.x);
     }
 }
