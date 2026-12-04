@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class SpinPropellerX : MonoBehaviour
+public class SpinPropellerXcs : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -11,6 +11,6 @@ public class SpinPropellerX : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.Rotate(Vector3.forward * -1 * Time.deltaTime);
+       transform.Rotate(Vector3.forward, 1000 * Time.deltaTime);
     }
 }
