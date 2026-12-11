@@ -1356,6 +1356,7 @@ GameObject:
   - component: {fileID: 1528036758056395525}
   - component: {fileID: 2728951971644057815}
   - component: {fileID: 4511606654878619204}
+  - component: {fileID: 8005668159602622767}
   m_Layer: 0
   m_Name: Rooster
   m_TagString: Untagged
@@ -1421,6 +1422,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveForward
   speed: 5
+--- !u!114 &8005668159602622767
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8739073805024738725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 098ea486655e9c646b51622e6d316030, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
 --- !u!1 &9007348006383542027
 GameObject:
   m_ObjectHideFlags: 0
