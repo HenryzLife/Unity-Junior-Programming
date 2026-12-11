@@ -14,6 +14,7 @@ public class PlayerController : MonoBehaviour
     void Start()
     {
         moveAction.Enable();
+        
         fireAction.Enable();
     }
 

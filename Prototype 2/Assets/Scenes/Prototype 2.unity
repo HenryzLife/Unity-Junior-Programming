@@ -643,28 +643,28 @@ MonoBehaviour:
       m_Groups: 
       m_Action: Move
       m_Flags: 8
-    - m_Name: 
-      m_Id: 67d5f0ac-5b1e-4cf4-87d0-356868b62979
-      m_Path: <Keyboard>/space
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Move
-      m_Flags: 0
     m_Flags: 0
     m_Priority: 0
   moveInput: {x: 0, y: 0}
   speed: 10
   xRange: 10
-  projectilePrefab: {fileID: 0}
+  projectilePrefab: {fileID: 2746741291787825742, guid: bc6e3e8cf237b6f4da193512b8ec5886, type: 3}
   fireAction:
     m_Name: Fire
-    m_Type: 0
-    m_ExpectedControlType: 
+    m_Type: 1
+    m_ExpectedControlType: Button
     m_Id: f2e99fb2-1dbe-4818-9a61-e58c90880da7
     m_Processors: 
     m_Interactions: 
-    m_SingletonActionBindings: []
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: 5abae54b-524b-4f9f-ae7c-ea8eb5fcdd7e
+      m_Path: <Keyboard>/space
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Fire
+      m_Flags: 0
     m_Flags: 0
     m_Priority: 0
 --- !u!1 &992285705
@@ -801,7 +801,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2595884823652638725, guid: 47d7bf4c5b741584c89b3927f2a8f4df, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -13
+      value: -10
       objectReference: {fileID: 0}
     - target: {fileID: 2595884823652638725, guid: 47d7bf4c5b741584c89b3927f2a8f4df, type: 3}
       propertyPath: m_LocalPosition.y
@@ -858,7 +858,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1528036758056395525, guid: 20c9665903c468047ba6de02a4ec9035, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 13
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 1528036758056395525, guid: 20c9665903c468047ba6de02a4ec9035, type: 3}
       propertyPath: m_LocalPosition.y
@@ -916,6 +916,10 @@ PrefabInstance:
     - target: {fileID: 2746741291787825742, guid: bc6e3e8cf237b6f4da193512b8ec5886, type: 3}
       propertyPath: m_Name
       value: Pizza
+      objectReference: {fileID: 0}
+    - target: {fileID: 5706547486291657662, guid: bc6e3e8cf237b6f4da193512b8ec5886, type: 3}
+      propertyPath: speed
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 8483622246658540151, guid: bc6e3e8cf237b6f4da193512b8ec5886, type: 3}
       propertyPath: m_LocalPosition.x
