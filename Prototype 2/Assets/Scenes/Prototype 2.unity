@@ -749,7 +749,6 @@ MonoBehaviour:
   - {fileID: 7594552078186649847, guid: 43f440cb869e19842a850576771949e3, type: 3}
   - {fileID: 5758045378453659179, guid: 47d7bf4c5b741584c89b3927f2a8f4df, type: 3}
   - {fileID: 8739073805024738725, guid: 20c9665903c468047ba6de02a4ec9035, type: 3}
-  - {fileID: 2746741291787825742, guid: bc6e3e8cf237b6f4da193512b8ec5886, type: 3}
   spawnAction:
     m_Name: Spawn
     m_Type: 0
@@ -768,6 +767,7 @@ MonoBehaviour:
       m_Flags: 0
     m_Flags: 0
     m_Priority: 0
+  animalIndex: 10
 --- !u!1 &1590138454
 GameObject:
   m_ObjectHideFlags: 0
