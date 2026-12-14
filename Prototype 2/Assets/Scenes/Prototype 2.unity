@@ -750,6 +750,24 @@ MonoBehaviour:
   - {fileID: 5758045378453659179, guid: 47d7bf4c5b741584c89b3927f2a8f4df, type: 3}
   - {fileID: 8739073805024738725, guid: 20c9665903c468047ba6de02a4ec9035, type: 3}
   - {fileID: 2746741291787825742, guid: bc6e3e8cf237b6f4da193512b8ec5886, type: 3}
+  spawnAction:
+    m_Name: Spawn
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 7c27cbd5-3142-4e02-a380-a532a837d999
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: 5b31c2dc-8391-434a-8afa-99d6996b1e9b
+      m_Path: <Keyboard>/s
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Spawn
+      m_Flags: 0
+    m_Flags: 0
+    m_Priority: 0
 --- !u!1 &1590138454
 GameObject:
   m_ObjectHideFlags: 0
