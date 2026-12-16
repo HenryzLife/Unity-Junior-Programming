@@ -20,7 +20,7 @@ public class SpawnManager : MonoBehaviour
         spawnAction.Enable();
     }
 
-    // Update is called once per frame
+    // Update is called once per framess
     void Update()
     {
        
