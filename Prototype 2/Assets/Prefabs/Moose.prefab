@@ -472,6 +472,7 @@ GameObject:
   - component: {fileID: 6753301044603332639}
   - component: {fileID: 1707368820347757726}
   - component: {fileID: 18179883562881807}
+  - component: {fileID: 4298157817076470475}
   m_Layer: 0
   m_Name: Moose
   m_TagString: Untagged
@@ -551,6 +552,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 098ea486655e9c646b51622e6d316030, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!65 &4298157817076470475
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5758045378453659179}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.27307406, y: 0.4782702, z: 0.48010853}
+  m_Center: {x: -0.0052444288, y: 0.2438864, z: 0.04082683}
 --- !u!1 &7613682320610675286
 GameObject:
   m_ObjectHideFlags: 0

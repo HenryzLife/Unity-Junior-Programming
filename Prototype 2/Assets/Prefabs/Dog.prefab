@@ -4321,6 +4321,7 @@ GameObject:
   - component: {fileID: 8320045972398559619}
   - component: {fileID: 2616952977499586297}
   - component: {fileID: 3983734059317088937}
+  - component: {fileID: 3839263113426076010}
   m_Layer: 0
   m_Name: Dog
   m_TagString: Untagged
@@ -4427,6 +4428,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 098ea486655e9c646b51622e6d316030, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!65 &3839263113426076010
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7594552078186649847}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.17656092, y: 0.20369816, z: 0.28459105}
+  m_Center: {x: -0.008685039, y: 0.0952354, z: 0.03014999}
 --- !u!1 &7630662154045358508
 GameObject:
   m_ObjectHideFlags: 0
