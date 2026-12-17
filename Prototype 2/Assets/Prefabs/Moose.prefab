@@ -473,6 +473,7 @@ GameObject:
   - component: {fileID: 1707368820347757726}
   - component: {fileID: 18179883562881807}
   - component: {fileID: 4298157817076470475}
+  - component: {fileID: 6152540116523891238}
   m_Layer: 0
   m_Name: Moose
   m_TagString: Untagged
@@ -573,6 +574,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.27307406, y: 0.4782702, z: 0.48010853}
   m_Center: {x: -0.0052444288, y: 0.2438864, z: 0.04082683}
+--- !u!114 &6152540116523891238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5758045378453659179}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b74b0e21f6f129f46a8266f4b391d846, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectCollisions
 --- !u!1 &7613682320610675286
 GameObject:
   m_ObjectHideFlags: 0
